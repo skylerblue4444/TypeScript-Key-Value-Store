@@ -1,0 +1,1 @@
+# TypeScript-Key-Value-Store\n\n## Overview\nEnterprise-grade key value store implementation in TypeScript.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/TypeScript-Key-Value-Store.git\ncd TypeScript-Key-Value-Store\n# Build instructions depend on the language\n```\n

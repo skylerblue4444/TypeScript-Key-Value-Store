@@ -1,0 +1,1 @@
+console.log('Starting TypeScript-Key-Value-Store service...');\n
